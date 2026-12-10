@@ -1,9 +1,17 @@
 {
   "name": "gamezone-react-native-sdk",
   "version": "1.0.0",
-  "description": "Native-performance React Native SDK for GameZone Rewarded Offerwall with PubScale-inspired UI, instant caching, and real-time level progress tracking.",
+  "description": "Native-performance React Native SDK for GameZone Rewarded Offerwall with instant caching, and real-time level progress tracking.",
   "main": "src/index.ts",
   "types": "src/index.ts",
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aslamSk301/gamezone_react_native_sdk.git"
+  },
   "scripts": {
     "typecheck": "tsc --noEmit"
   },
@@ -21,6 +29,7 @@
   },
   "devDependencies": {
     "@types/react": "^18.2.0",
+    "react-native": "^0.76.5",
     "typescript": "^5.0.0"
   }
 }

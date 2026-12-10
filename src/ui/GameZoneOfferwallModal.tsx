@@ -185,7 +185,7 @@ export const GameZoneOfferwallModal: React.FC<GameZoneOfferwallProps> = ({
       onRequestClose={onClose}
     >
       <SafeAreaView style={styles.safeRoot}>
-        <StatusBar barStyle="light-content" backgroundColor="#0F172A" />
+        <StatusBar barStyle="light-content" />
 
         {/* 1. Top Publisher Banner */}
         <View style={styles.banner}>
