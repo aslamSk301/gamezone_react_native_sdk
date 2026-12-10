@@ -1,0 +1,26 @@
+{
+  "name": "gamezone-react-native-sdk",
+  "version": "1.0.0",
+  "description": "Native-performance React Native SDK for GameZone Rewarded Offerwall with PubScale-inspired UI, instant caching, and real-time level progress tracking.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "react-native",
+    "offerwall",
+    "gamezone",
+    "rewards",
+    "monetization"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.71.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.0.0"
+  }
+}
