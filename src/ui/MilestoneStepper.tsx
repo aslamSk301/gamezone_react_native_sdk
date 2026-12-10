@@ -208,7 +208,7 @@ const styles = StyleSheet.create({
   },
   rewardText: {
     color: '#FFFFFF',
-    fontSize: 11,
+    fontSize: 14,
     fontWeight: '800',
   },
 });

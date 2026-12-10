@@ -294,7 +294,7 @@ const styles = StyleSheet.create({
   },
   nextCoinText: {
     color: '#B45309',
-    fontSize: 11,
+    fontSize: 14,
     fontWeight: '800',
   },
   continueBtn: {

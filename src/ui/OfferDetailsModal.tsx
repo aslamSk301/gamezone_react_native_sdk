@@ -300,7 +300,7 @@ const styles = StyleSheet.create({
   },
   coinText: {
     color: '#FFFFFF',
-    fontSize: 12,
+    fontSize: 15,
     fontWeight: '800',
   },
   progressDoneText: {

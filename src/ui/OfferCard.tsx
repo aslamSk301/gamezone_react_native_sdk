@@ -219,9 +219,9 @@ const styles = StyleSheet.create({
     paddingVertical: 5,
   },
   coinCircle: {
-    width: 16,
-    height: 16,
-    borderRadius: 8,
+    width: 20,
+    height: 20,
+    borderRadius: 10,
     backgroundColor: '#F59E0B',
     alignItems: 'center',
     justifyContent: 'center',
@@ -229,12 +229,12 @@ const styles = StyleSheet.create({
   },
   coinG: {
     color: '#FFFFFF',
-    fontSize: 10,
+    fontSize: 13,
     fontWeight: '900',
   },
   coinText: {
     color: '#FFFFFF',
-    fontSize: 12,
+    fontSize: 15,
     fontWeight: '800',
   },
   viewText: {
