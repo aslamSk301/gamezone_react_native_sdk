@@ -9,10 +9,14 @@ A native-performance React Native SDK for the **GameZone Rewarded Offerwall** fe
 Add `gamezone-react-native-sdk` to your React Native project:
 
 ```bash
-npm install https://github.com/aslamSk301/gamezone-react-native-sdk.git
-# or using local path:
-npm install ../gamezone-react-native-sdk
+npm install gamezone-react-native-sdk
+# or using yarn
+yarn add gamezone-react-native-sdk
 ```
+
+Requirements: React `>=18.0.0`, React Native `>=0.71.0`, Android `minSdkVersion 21`+.
+
+**Source:** [github.com/aslamSk301/gamezone_react_native_sdk](https://github.com/aslamSk301/gamezone_react_native_sdk)
 
 ---
 
